@@ -1,0 +1,26 @@
+{
+  "updated": "2026-12-25T10:41:56-05:00",
+  "weekStart": "2026-12-21",
+  "wkTss": 313,
+  "wkTssExact": 312.6,
+  "dayTss": 40,
+  "dayTssExact": 40.4,
+  "dailyTss": [
+    66,
+    74,
+    60,
+    72,
+    40,
+    0,
+    0
+  ],
+  "ctl": 70,
+  "ctlExact": 70.1,
+  "atl": 66,
+  "atlExact": 65.5,
+  "tsb": 1,
+  "tsbExact": 1.2,
+  "bikeMin": 300,
+  "runMi": 10.6,
+  "swimYd": 0
+}
